@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>SIGNUP</title>
+    </head>
+
+    <body>
+        <h2>signup</h2>
+        <div>
+        <input type="text" placeholder="Enter your username" id="input1"><br/>
+        <input type="number" placeholder="Enter your phonenumber" id="input2"><br/>
+        <input type="text" placeholder="Enter your email" id="input3"><br/>
+        <input type="text" placeholder="Enter your password" id="input4"><br/>
+        <input type="text" placeholder="Confrim password" id="input5"><br/>
+        <button onclick="handleSumbit()">signup</button>
+        </div>
+
+        <script>
+               
+               function handleSumbit(){
+                let username = document.getElementById("input1").value .trim();
+                let phonenumber =document.getElementById("input2").value .trim();
+                let email = document.getElementById("input3").value .trim();
+                let password = document.getElementById("input4").value .trim();
+                let confrimpassword = document.getElementById("input5").value .trim();
+
+                if(username === '' || phonenumber === '' || email === '' || password === '' || confrimpassword === ''){
+                   alert("please fill the all details")
+                } else if(password!==confrimpassword){
+                  alert("password invalid")
+                }else {
+                    alert("signup sucess")
+                    localStorage.setItem("username" ,username)
+                    localStorage.setItem("phonenumber",phonenumber)
+                    localStorage.setItem("email",email)
+                    localStorage.setItem("password",password)
+                    localStorage.setItem("confrimpassword",confrimpassword)
+                    window.location.href ="login.html"
+                  
+                }
+                
+            }
+            
+
+                
+               
+
+
+
+        </script>
+
+     </body>
+</html>

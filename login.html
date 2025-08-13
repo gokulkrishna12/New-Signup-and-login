@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>LOGIN</title>
+    </head>
+    <body>
+        <div>
+        <input type="text" placeholder="Enter your usenermane" id="input1"><br/>
+        <!-- <input type="number" placeholder="Enter your phonenumber" id="input2"><br/>
+        <input type="text" placeholder="Enter your email" id="input3"><br/> -->
+        <input type="text" placeholder="Enter your password" id="input4"><br/>
+        <input type="text" placeholder="Confrim password" id="input5"><br/>
+        <button onclick="handleSubmit()">login</button>
+        </div>
+
+        <script>
+
+        function handleSubmit() {
+         let username = document.getElementById("input1").value;
+         let password = document.getElementById("input4").value;
+         let confirmPassword = document.getElementById("input5").value;
+
+         let signupUsername = localStorage.getItem("username");
+         let signupPassword = localStorage.getItem("password");
+         let signupConfirmPassword = localStorage.getItem("confirmpassword");
+
+         if (username === "" || password === "" || confirmPassword === "") {
+        alert("Please fill all the details");
+        } 
+         else if (username === signupUsername && password && signupPassword && confirmPassword === signupConfirmPassword) {
+        alert("login sucess");
+       } 
+          else {
+        alert("Invalid username or password");
+        }
+      }
+            // function  handleSumbit(){
+            //     let username = document.getElementById("input1").value
+            //     let password = document.getElementById("input4").value
+            //     let confrimpassword = document.getElementById("input5").value
+            //     let signupusername=localStorage.getItem("username").value
+            //     let signuppassword=localStorage.getItem("password").value
+            //     let signupconfrimpassword=localStorage.getItem("confrimpassword").value
+
+
+            //      if(username === '' || password === '' || confrimpassword === ''){
+            //     alert("plesase fill the all details")
+            // }else if(signupusername !== username && signuppassword !== password && signupconfrimpassword !== confrimpassword ){
+            //     alert("Invalid username or password")
+
+            // }else{
+            //     alert("login sucess")
+            // }
+
+    
+
+            // }
+
+
+        </script>
+
+
+    </body>
+</html>
