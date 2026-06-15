@@ -2,16 +2,17 @@
 <html>
     <head>
         <title>SIGNUP</title>
+        <link rel="stylesheet" href="style.css">
     </head>
 
     <body>
-        <h2>signup</h2>
+        <h2>SIGN UP</h2>
         <div>
         <input type="text" placeholder="Enter your username" id="input1"><br/>
         <input type="number" placeholder="Enter your phonenumber" id="input2"><br/>
         <input type="text" placeholder="Enter your email" id="input3"><br/>
         <input type="text" placeholder="Enter your password" id="input4"><br/>
-        <input type="text" placeholder="Confrim password" id="input5"><br/>
+        <input type="text" placeholder="Confirm password" id="input5"><br/>
         <button onclick="handleSumbit()">signup</button>
         </div>
 
@@ -22,19 +23,19 @@
                 let phonenumber =document.getElementById("input2").value .trim();
                 let email = document.getElementById("input3").value .trim();
                 let password = document.getElementById("input4").value .trim();
-                let confrimpassword = document.getElementById("input5").value .trim();
+                let confirmpassword = document.getElementById("input5").value .trim();
 
-                if(username === '' || phonenumber === '' || email === '' || password === '' || confrimpassword === ''){
+                if(username === '' || phonenumber === '' || email === '' || password === '' || confirmpassword === ''){
                    alert("please fill the all details")
-                } else if(password!==confrimpassword){
-                  alert("password invalid")
+                    } else if(password!==confirmpassword){
+                  alert("confirm password is not same as password")
                 }else {
                     alert("signup sucess")
                     localStorage.setItem("username" ,username)
                     localStorage.setItem("phonenumber",phonenumber)
                     localStorage.setItem("email",email)
                     localStorage.setItem("password",password)
-                    localStorage.setItem("confrimpassword",confrimpassword)
+                    localStorage.setItem("confirmpassword",confirmpassword)
                     window.location.href ="login.html"
                   
                 }
